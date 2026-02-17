@@ -118,7 +118,7 @@ def logarithmic_transformation(image):
     return output_image
 
 
-
+#testing
 def main():
     
     
@@ -137,5 +137,6 @@ def main():
         _, thresh = cv2.threshold(image, 127, 255, cv2.THRESH_BINARY)
 
         num_labels, labels, stats, centroids = cv2.connectedComponentsWithStats(thresh, connectivity=8)
-        print(num_labels , len(np.unique(CCA(thresh))))
-main()
+        print(f"Built in CCA :{num_labels}" , f"My implementation: {len(np.unique(CCA(thresh)))}")
+
+# main()
